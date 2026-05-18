@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://tco7efk4eyhl"]
+
+[ext_resource type="Texture2D" uid="uid://b7pci6jjy667a" path="res://Recursos/1206573.jpg" id="1_yq54j"]
+[ext_resource type="Script" uid="uid://swcdfwsoggho" path="res://personagem.gd" id="2_1ap6j"]
+[ext_resource type="Texture2D" uid="uid://bs3gs5nne6rvx" path="res://Recursos/R.webp" id="3_qn35j"]
+
+[node name="Jogo" type="Node2D" unique_id=1120504451]
+
+[node name="fundo" type="Sprite2D" parent="." unique_id=1530351393]
+position = Vector2(573, 324.00003)
+scale = Vector2(0.5939814, 0.59398144)
+texture = ExtResource("1_yq54j")
+
+[node name="personagem" type="CharacterBody2D" parent="." unique_id=1069978973]
+script = ExtResource("2_1ap6j")
+
+[node name="imagem" type="Sprite2D" parent="personagem" unique_id=857834836]
+position = Vector2(874.00006, 494)
+scale = Vector2(0.118086696, 0.118086696)
+texture = ExtResource("3_qn35j")
